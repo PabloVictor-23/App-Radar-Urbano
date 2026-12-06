@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Radar Urbano</string>
+    <string name="app_tagline">Mapeamento Cidadão de Ocorrências Urbanas</string>
+    <string name="title_cadastro">Novo Registro</string>
+    <string name="title_detalhes">Detalhes da Ocorrência</string>
+
+    <!-- Sensores & Hardware Header -->
+    <string name="label_hardware_status">Sensores &amp; Hardware</string>
+    <string name="status_total_ocorrencias">%d ocorrências cadastradas</string>
+    <string name="status_total_zero">Nenhuma ocorrência cadastrada</string>
+    <string name="status_internet_online">Internet Conectada</string>
+    <string name="status_internet_offline">Modo Offline</string>
+    <string name="status_gps_active">GPS Ativo</string>
+    <string name="status_gyro_active">Giroscópio Ativo</string>
+
+    <!-- Formulário Cadastro -->
+    <string name="hint_titulo">Título da Ocorrência (ex: Buraco na via)</string>
+    <string name="hint_descricao">Descrição detalhada (opcional)</string>
+    <string name="label_categoria">Categoria do Problema</string>
+    <string name="btn_salvar_ocorrencia">Salvar Ocorrência</string>
+    <string name="btn_tirar_foto">Tirar Foto</string>
+    <string name="btn_trocar_foto">Trocar Foto</string>
+
+    <!-- Giroscópio & Estabilização -->
+    <string name="label_giroscopio_telemetria">Nivelador &amp; Telemetria do Giroscópio</string>
+    <string name="label_eixo_x">Eixo X: %.2f rad/s</string>
+    <string name="label_eixo_y">Eixo Y: %.2f rad/s</string>
+    <string name="label_eixo_z">Eixo Z: %.2f rad/s</string>
+    <string name="status_estavel">Aparelho Estável (Ideal para Foto)</string>
+    <string name="status_instavel">Em Movimento (Estabilize para Fotografar)</string>
+
+    <!-- Áudio & Microfone -->
+    <string name="label_audio_relato">Relato em Áudio (Microfone)</string>
+    <string name="btn_gravar_audio">Gravar Voz</string>
+    <string name="btn_parar_gravacao">Parar Gravação</string>
+    <string name="btn_reproduzir_audio">Ouvir Áudio</string>
+    <string name="btn_pausar_audio">Pausar</string>
+    <string name="msg_audio_gravado">Áudio gravado com sucesso (%s)</string>
+    <string name="msg_gravando_audio">Gravando relato de voz…</string>
+
+    <!-- GPS & Nominatim -->
+    <string name="label_localizacao_gps">Localização GPS &amp; Endereço</string>
+    <string name="btn_atualizar_gps">Atualizar GPS</string>
+    <string name="label_latitude">Latitude: %.6f</string>
+    <string name="label_longitude">Longitude: %.6f</string>
+    <string name="msg_buscando_endereco">Buscando endereço via OpenStreetMap Nominatim…</string>
+    <string name="msg_gps_obtendo">Obtendo coordenadas do satélite…</string>
+
+    <!-- Lista & Detalhes -->
+    <string name="empty_list_title">Nenhum registro encontrado</string>
+    <string name="empty_list_subtitle">Clique no botão abaixo para adicionar a primeira ocorrência urbana com fotos, áudio e GPS.</string>
+    <string name="confirm_delete_title">Excluir Ocorrência?</string>
+    <string name="confirm_delete_message">Tem certeza que deseja apagar esta ocorrência e seus arquivos de foto/áudio?</string>
+    <string name="btn_confirmar">Confirmar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="msg_excluida_sucesso">Ocorrência excluída com sucesso.</string>
+    <string name="msg_salva_sucesso">Ocorrência cadastrada com sucesso!</string>
+    <string name="msg_erro_validacao">Por favor, preencha o título da ocorrência.</string>
+
+    <!-- Mapa -->
+    <string name="label_mapa_interativo">Mapa Interativo (Leaflet / OSM)</string>
+    <string name="map_marker_title">Local da Ocorrência</string>
+
+    <!-- Permissões -->
+    <string name="perm_rationale_msg">O Radar Urbano requer permissões de Câmera, Microfone e Localização para registrar ocorrências com precisão.</string>
+</resources>
